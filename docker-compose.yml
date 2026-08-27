@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  hostelfix-backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: hostelfix-backend-service
+    ports:
+      - "5000:5000"
+    environment:
+      - PORT=5000
+      - NODE_ENV=production
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "-q", "http://localhost:5000/api/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 3

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complaint Details | HOSTELFIX</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="app-container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="brand-logo">
+          <div class="brand-icon">🔧</div>
+          <span>HOSTELFIX</span>
+        </div>
+      </div>
+
+      <ul class="sidebar-menu">
+        <li class="menu-item"><a href="student-dashboard.html">📊 Dashboard</a></li>
+        <li class="menu-item"><a href="complaint.html">➕ New Complaint</a></li>
+        <li class="menu-item active"><a href="my-complaints.html">📑 My Complaints</a></li>
+        <li class="menu-item"><a href="profile.html">👤 Profile</a></li>
+        <li class="menu-item" style="margin-top: auto;"><a href="#" onclick="window.logoutUser()">🚪 Logout</a></li>
+      </ul>
+
+      <div class="sidebar-footer">
+        <div class="user-profile-badge">
+          <div class="user-avatar" id="sidebar-user-avatar">S</div>
+          <div class="user-details">
+            <div class="user-name" id="sidebar-user-name">Student User</div>
+            <div class="user-role" id="sidebar-user-role">STUDENT</div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Wrapper -->
+    <div class="main-wrapper">
+      <header class="top-header">
+        <div class="header-title">
+          <h1>Complaint Tracking & Details</h1>
+        </div>
+        <div class="header-actions">
+          <a href="my-complaints.html" class="btn btn-secondary btn-sm">← Back to List</a>
+        </div>
+      </header>
+
+      <main class="content-body">
+        <div id="complaint-details-root">
+          <!-- Dynamically populated -->
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- JS Modules -->
+  <script type="module" src="js/firebase-config.js"></script>
+  <script type="module" src="js/utils.js"></script>
+  <script type="module" src="js/auth.js"></script>
+  <script type="module" src="js/notifications.js"></script>
+  <script type="module" src="js/student.js"></script>
+</body>
+</html>

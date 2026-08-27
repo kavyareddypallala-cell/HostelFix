@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HOSTELFIX | Smart Cloud-Based Hostel Complaint & Maintenance System</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="landing-nav">
+    <div class="brand-logo" style="color: var(--neutral-900);">
+      <div class="brand-icon">🔧</div>
+      <span>HOSTELFIX</span>
+    </div>
+    <div style="display: flex; gap: 1rem; align-items: center;">
+      <a href="login.html" class="btn btn-secondary">Log In</a>
+      <a href="register.html" class="btn btn-primary">Get Started</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div style="max-width: 900px; margin: 0 auto;">
+      <span class="badge badge-assigned" style="margin-bottom: 1.5rem; padding: 0.5rem 1rem; font-size: 0.85rem;">☁️ Smart Cloud-Based Maintenance Platform</span>
+      <h1 class="hero-title">Report Hostel Problems in Seconds. Track Repairs in Real-Time.</h1>
+      <p class="hero-subtitle">"Report it. Track it. Fix it." HOSTELFIX connects students, wardens, and maintenance staff on a single unified cloud platform for transparent hostel living.</p>
+      
+      <div style="display: flex; gap: 1rem; justify-content: center; margin-bottom: 3rem;">
+        <a href="register.html" class="btn btn-primary" style="padding: 0.9rem 2rem; font-size: 1rem;">File a Complaint Now</a>
+        <a href="login.html" class="btn btn-secondary" style="padding: 0.9rem 2rem; font-size: 1rem;">Explore Demo Dashboards</a>
+      </div>
+
+      <!-- Dashboard Visual Preview -->
+      <div style="background: white; padding: 1.5rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-xl); border: 1px solid var(--neutral-200); text-align: left;">
+        <div style="display: flex; gap: 0.5rem; margin-bottom: 1rem;">
+          <div style="width: 12px; height: 12px; border-radius: 50%; background: #EF4444;"></div>
+          <div style="width: 12px; height: 12px; border-radius: 50%; background: #F59E0B;"></div>
+          <div style="width: 12px; height: 12px; border-radius: 50%; background: #10B981;"></div>
+        </div>
+
+        <div class="grid-4" style="margin-bottom: 1rem;">
+          <div class="stat-card" style="padding: 1rem;">
+            <div><div class="stat-label">Total Reported</div><div class="stat-value">124</div></div>
+            <div class="stat-icon total">📊</div>
+          </div>
+          <div class="stat-card" style="padding: 1rem;">
+            <div><div class="stat-label">In Progress</div><div class="stat-value">18</div></div>
+            <div class="stat-icon in-progress">⚡</div>
+          </div>
+          <div class="stat-card" style="padding: 1rem;">
+            <div><div class="stat-label">Resolved</div><div class="stat-value">98</div></div>
+            <div class="stat-icon resolved">✅</div>
+          </div>
+          <div class="stat-card" style="padding: 1rem;">
+            <div><div class="stat-label">Emergency</div><div class="stat-value">2</div></div>
+            <div class="stat-icon emergency">🚨</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section style="padding: 5rem 2rem; background: #ffffff;">
+    <div style="max-width: 1100px; margin: 0 auto; text-align: center;">
+      <h2 style="font-size: 2.25rem; font-weight: 800; color: var(--neutral-900); margin-bottom: 0.75rem;">How HOSTELFIX Works</h2>
+      <p style="color: var(--neutral-500); max-width: 600px; margin: 0 auto 3.5rem auto;">Streamlined 4-step workflow ensuring rapid resolution of hostel infrastructure issues.</p>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2rem;">
+        <div style="padding: 1.5rem;">
+          <div style="width: 60px; height: 60px; background: var(--primary-50); color: var(--primary-600); border-radius: var(--radius-full); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: 800; margin: 0 auto 1rem auto;">1</div>
+          <h3 style="font-weight: 700; margin-bottom: 0.5rem;">Report Issue</h3>
+          <p style="font-size: 0.9rem; color: var(--neutral-600);">Student submits issue with block, floor, room number, priority, and photo proof.</p>
+        </div>
+
+        <div style="padding: 1.5rem;">
+          <div style="width: 60px; height: 60px; background: var(--primary-50); color: var(--primary-600); border-radius: var(--radius-full); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: 800; margin: 0 auto 1rem auto;">2</div>
+          <h3 style="font-weight: 700; margin-bottom: 0.5rem;">Smart Assign</h3>
+          <p style="font-size: 0.9rem; color: var(--neutral-600);">Warden reviews complaint and assigns specialized maintenance technician.</p>
+        </div>
+
+        <div style="padding: 1.5rem;">
+          <div style="width: 60px; height: 60px; background: var(--primary-50); color: var(--primary-600); border-radius: var(--radius-full); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: 800; margin: 0 auto 1rem auto;">3</div>
+          <h3 style="font-weight: 700; margin-bottom: 0.5rem;">Technician Fix</h3>
+          <p style="font-size: 0.9rem; color: var(--neutral-600);">Staff accepts work order, carries out repair, and updates progress live.</p>
+        </div>
+
+        <div style="padding: 1.5rem;">
+          <div style="width: 60px; height: 60px; background: var(--primary-50); color: var(--primary-600); border-radius: var(--radius-full); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: 800; margin: 0 auto 1rem auto;">4</div>
+          <h3 style="font-weight: 700; margin-bottom: 0.5rem;">Real-time Resolve</h3>
+          <p style="font-size: 0.9rem; color: var(--neutral-600);">Student receives real-time notification upon completion with resolution notes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Grid Section -->
+  <section style="padding: 4rem 2rem; background: var(--neutral-50);">
+    <div style="max-width: 1200px; margin: 0 auto;">
+      <div style="text-align: center; margin-bottom: 3rem;">
+        <h2 style="font-size: 2.25rem; font-weight: 800; color: var(--neutral-900);">Enterprise-Grade Hostel Features</h2>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">📝</div>
+          <h3 style="font-weight: 700; margin-bottom: 0.5rem;">Easy Complaint Reporting</h3>
+          <p style="font-size: 0.9rem; color: var(--neutral-600);">Intuitive form with pre-filled room details and category dropdowns.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">⏱️</div>
+          <h3 style="font-weight: 700; margin-bottom: 0.5rem;">Real-Time Status Tracking</h3>
+          <p style="font-size: 0.9rem; color: var(--neutral-600);">Live Firestore updates track progress visually from Reported to Resolved.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">📸</div>
+          <h3 style="font-weight: 700; margin-bottom: 0.5rem;">Photo Evidence Upload</h3>
+          <p style="font-size: 0.9rem; color: var(--neutral-600);">Drag-and-drop image upload stored securely on Firebase Cloud Storage.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">⚙️</div>
+          <h3 style="font-weight: 700; margin-bottom: 0.5rem;">Smart Staff Assignment</h3>
+          <p style="font-size: 0.9rem; color: var(--neutral-600);">Wardens can assign specific technicians based on skill specialization.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">☁️</div>
+          <h3 style="font-weight: 700; margin-bottom: 0.5rem;">Cloud-Based Infrastructure</h3>
+          <p style="font-size: 0.9rem; color: var(--neutral-600);">Powered by Firebase Authentication, NoSQL Firestore, and Dockerized Backend.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">📈</div>
+          <h3 style="font-weight: 700; margin-bottom: 0.5rem;">Maintenance Analytics</h3>
+          <p style="font-size: 0.9rem; color: var(--neutral-600);">Identify most problematic hostel blocks and frequent breakdown categories.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer style="background: var(--neutral-900); color: var(--neutral-400); padding: 3rem 2rem; border-top: 1px solid rgba(255,255,255,0.1);">
+    <div style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+      <div class="brand-logo" style="color: white;">
+        <div class="brand-icon">🔧</div>
+        <span>HOSTELFIX</span>
+      </div>
+      <div style="font-size: 0.85rem;">
+        © 2026 HOSTELFIX Cloud Project Expo. Built with Firebase, Express & Docker.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

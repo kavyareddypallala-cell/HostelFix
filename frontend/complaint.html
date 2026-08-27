@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Submit Complaint | HOSTELFIX</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="app-container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="brand-logo">
+          <div class="brand-icon">🔧</div>
+          <span>HOSTELFIX</span>
+        </div>
+      </div>
+
+      <ul class="sidebar-menu">
+        <li class="menu-item"><a href="student-dashboard.html">📊 Dashboard</a></li>
+        <li class="menu-item active"><a href="complaint.html">➕ New Complaint</a></li>
+        <li class="menu-item"><a href="my-complaints.html">📑 My Complaints</a></li>
+        <li class="menu-item"><a href="profile.html">👤 Profile</a></li>
+        <li class="menu-item" style="margin-top: auto;"><a href="#" onclick="window.logoutUser()">🚪 Logout</a></li>
+      </ul>
+
+      <div class="sidebar-footer">
+        <div class="user-profile-badge">
+          <div class="user-avatar" id="sidebar-user-avatar">S</div>
+          <div class="user-details">
+            <div class="user-name" id="sidebar-user-name">Student User</div>
+            <div class="user-role" id="sidebar-user-role">STUDENT</div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Wrapper -->
+    <div class="main-wrapper">
+      <header class="top-header">
+        <div class="header-title">
+          <h1>Submit Maintenance Complaint</h1>
+        </div>
+        <div class="header-actions">
+          <button class="notification-btn" id="notification-bell" title="Notifications">
+            🔔
+            <span class="notification-badge" id="notification-count" style="display: none;">0</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="content-body">
+        <div class="panel" style="max-width: 800px; margin: 0 auto;">
+          <div class="panel-header">
+            <h3 class="panel-title">Report Hostel Problem</h3>
+            <span style="font-size: 0.85rem; color: var(--neutral-500);">Fill in details accurately for quick resolution</span>
+          </div>
+
+          <form id="complaint-form">
+            <!-- Hostel Location Row -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="hostelBlock" class="form-label">Hostel Block</label>
+                <select id="hostelBlock" class="form-control" required>
+                  <option value="Block A">Block A</option>
+                  <option value="Block B">Block B</option>
+                  <option value="Block C">Block C</option>
+                  <option value="Block D">Block D</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="floor" class="form-label">Floor</label>
+                <select id="floor" class="form-control" required>
+                  <option value="Ground">Ground Floor</option>
+                  <option value="1">1st Floor</option>
+                  <option value="2">2nd Floor</option>
+                  <option value="3">3rd Floor</option>
+                  <option value="4">4th Floor</option>
+                  <option value="5">5th Floor</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="roomNumber" class="form-label">Room Number</label>
+                <input type="text" id="roomNumber" class="form-control" placeholder="e.g. 312" required>
+              </div>
+            </div>
+
+            <!-- Title & Smart Suggestion -->
+            <div class="form-group">
+              <label for="complaintTitle" class="form-label">Complaint Title</label>
+              <input type="text" id="complaintTitle" class="form-control" placeholder="e.g. Ceiling fan humming loudly and producing sparks" required>
+            </div>
+
+            <div class="form-group">
+              <label for="complaintDescription" class="form-label">Detailed Description</label>
+              <textarea id="complaintDescription" class="form-control" rows="4" placeholder="Describe the issue in detail so maintenance technicians can bring necessary tools..." required></textarea>
+              
+              <!-- Smart Suggestion Display -->
+              <div id="smart-suggestion-box" class="suggestion-box" style="display: none;"></div>
+            </div>
+
+            <!-- Category & Priority Row -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="complaintCategory" class="form-label">Category</label>
+                <select id="complaintCategory" class="form-control" required>
+                  <option value="Electrical">Electrical</option>
+                  <option value="Plumbing">Plumbing</option>
+                  <option value="Furniture">Furniture</option>
+                  <option value="Cleaning">Cleaning</option>
+                  <option value="Bathroom">Bathroom</option>
+                  <option value="Water">Water Supply</option>
+                  <option value="Wi-Fi">Wi-Fi / Internet</option>
+                  <option value="Mess/Food">Mess / Food</option>
+                  <option value="Security">Security / Locks</option>
+                  <option value="Pest Control">Pest Control</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="complaintPriority" class="form-label">Priority Level</label>
+                <select id="complaintPriority" class="form-control" required>
+                  <option value="Low">Low (Minor inconvenience)</option>
+                  <option value="Normal" selected>Normal (Standard repair)</option>
+                  <option value="High">High (Needs fast attention)</option>
+                  <option value="Emergency">Emergency (Immediate hazard)</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Drag & Drop Photo Evidence Upload -->
+            <div class="form-group">
+              <label class="form-label">Attach Photo Evidence (Optional)</label>
+              <div class="dropzone" id="image-dropzone">
+                <div class="dropzone-icon">📷</div>
+                <div style="font-weight: 600; color: var(--neutral-800);">Drag and drop photo here, or click to browse</div>
+                <div style="font-size: 0.8rem; color: var(--neutral-400); margin-top: 0.25rem;">Supports JPG, PNG, WEBP (Max 5MB)</div>
+                <input type="file" id="imageFile" accept="image/*" style="display: none;">
+              </div>
+              <img id="image-preview" class="img-preview" alt="Preview of evidence photo" />
+            </div>
+
+            <div style="display: flex; justify-content: flex-end; gap: 1rem; margin-top: 2rem;">
+              <a href="student-dashboard.html" class="btn btn-secondary">Cancel</a>
+              <button type="submit" id="submit-btn" class="btn btn-primary" style="padding: 0.85rem 2rem;">Submit Complaint</button>
+            </div>
+          </form>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- JS Modules -->
+  <script type="module" src="js/firebase-config.js"></script>
+  <script type="module" src="js/utils.js"></script>
+  <script type="module" src="js/auth.js"></script>
+  <script type="module" src="js/notifications.js"></script>
+  <script type="module" src="js/student.js"></script>
+</body>
+</html>
